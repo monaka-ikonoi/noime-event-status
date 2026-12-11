@@ -158,7 +158,7 @@ function renderHeaders(table, items, prefix) {
     row.className = `${name}-heading`;
     return row;
   });
-  const corner = textElement("th", "受付回", "round-column");
+  const corner = textElement("th", "", "round-column");
   corner.scope = "col";
   corner.rowSpan = levels.length;
   rows[0].append(corner);
@@ -328,7 +328,7 @@ function createEventCard(event, prefix) {
     } else if (items.length === 0) {
       emptyMessage = "条件に一致する販売枠がありません。";
     } else if (event.rounds.length === 0) {
-      emptyMessage = "受付回の記録がありません。";
+      emptyMessage = "記録がありません。";
     }
 
     showMessage(message, emptyMessage);
