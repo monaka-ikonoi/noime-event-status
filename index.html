@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="≠MEのキャラアニ抽選販売状況を、メンバー・日程・受付回ごとに確認できます。">
+    <title>≠ME 完売表</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <h1><span class="wordmark">≠ME</span> 完売表</h1>
+      <ul id="legend" class="legend" aria-label="販売状況の凡例"></ul>
+    </header>
+
+    <main class="shell">
+      <p id="load-notice" class="data-notice" role="status" hidden></p>
+      <p id="load-message" class="message" role="status">販売状況を読み込んでいます…</p>
+      <noscript>販売状況を表示するには、JavaScriptを有効にしてください。</noscript>
+      <div id="events" class="event-list"></div>
+    </main>
+
+    <footer class="site-footer">
+      <p>最終更新：<span id="last-updated">不明</span></p>
+    </footer>
+
+    <template id="event-template">
+      <details class="event-card">
+        <summary class="event-summary">
+          <h2 class="event-heading">
+            <span class="event-name"></span>
+            <span class="result-count" role="status"><strong class="item-count"></strong>枠・受付<strong class="round-count"></strong>回</span>
+          </h2>
+        </summary>
+
+        <div class="event-header">
+          <button class="filter-toggle chip" type="button" aria-expanded="false">絞り込み</button>
+          <form class="filters" aria-label="販売枠の絞り込み">
+            <fieldset class="member-options">
+              <legend class="visually-hidden">メンバー</legend>
+              <div class="filter-row"></div>
+            </fieldset>
+            <fieldset class="session-options">
+              <legend class="visually-hidden">日程（開催日・会場）</legend>
+              <div class="filter-row"></div>
+            </fieldset>
+          </form>
+
+          <p class="data-notice" role="status" hidden></p>
+        </div>
+        <p class="event-message message" role="status" hidden></p>
+        <div class="matrix-scroll" role="region" tabindex="0" hidden></div>
+      </details>
+    </template>
+  </body>
+</html>
