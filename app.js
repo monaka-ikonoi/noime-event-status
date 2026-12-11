@@ -31,9 +31,8 @@ function compareSessions(left, right) {
     || compareText(left.id, right.id);
 }
 
-function compareItems(left, right) {
-  return compareText(left.member, right.member)
-    || compareSessions(left.session, right.session)
+function compareItemSlots(left, right) {
+  return compareSessions(left.session, right.session)
     || compareText(left.timeslot.part, right.timeslot.part)
     || compareText(left.timeslot.time, right.timeslot.time)
     || compareText(left.timeslotId, right.timeslotId)
@@ -82,11 +81,15 @@ function prepareEvent(event) {
     return true;
   });
 
+  const members = new Set(Array.from(itemsById.values(), (item) => item.member));
+  const memberRanks = new Map(Array.from(members, (member, index) => [member, index]));
   const items = Array.from(itemsById.values(), (item) => ({
     ...item,
     session: sessions.get(item.sessionId),
     timeslot: timeslots.get(item.timeslotId),
-  })).sort(compareItems);
+  })).sort((left, right) =>
+    memberRanks.get(left.member) - memberRanks.get(right.member) || compareItemSlots(left, right),
+  );
 
   const rounds = Array.from(indexRecords(event.rounds, (round) => hasText(round.name)).values(), (round) => {
     const states = new Map();
