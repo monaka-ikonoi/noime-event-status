@@ -252,7 +252,7 @@
       "rounds": [
         {
           "id": "sale-1-round-1",
-          "name": "第1販売1次受付",
+          "name": "1-1",
           "items": [
             { "itemId": "2027-02-14-talk-1-永田詩央里", "status": "available" },
             { "itemId": "2027-02-14-talk-2-永田詩央里", "status": "available" },
@@ -488,7 +488,7 @@
         },
         {
           "id": "sale-1-round-2",
-          "name": "第1販売2次受付",
+          "name": "1-2",
           "items": [
             { "itemId": "2027-02-14-talk-1-尾木波菜", "status": "available" },
             { "itemId": "2027-02-14-talk-2-尾木波菜", "status": "available" },
@@ -1021,7 +1021,7 @@
       "rounds": [
         {
           "id": "sale-1-round-1",
-          "name": "第1販売1次受付",
+          "name": "1-1",
           "items": [
             { "itemId": "2027-02-03-talk-1-永田詩央里", "status": "available" },
             { "itemId": "2027-02-03-talk-2-永田詩央里", "status": "available" },
@@ -1299,7 +1299,7 @@
         },
         {
           "id": "sale-1-round-2",
-          "name": "第1販売2次受付",
+          "name": "1-2",
           "items": [
             { "itemId": "2027-02-03-talk-1-尾木波菜", "status": "available" },
             { "itemId": "2027-02-03-talk-2-尾木波菜", "status": "available" },
