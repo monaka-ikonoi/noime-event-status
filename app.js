@@ -149,7 +149,7 @@ function renderHeaders(table, items, prefix) {
       name: "part",
       key: (item) => item.id,
       label: (item) => item.timeslot.part,
-      detail: (item) => item.timeslot.time,
+      detail: (item) => item.type,
     },
   ];
   const head = table.createTHead();
@@ -176,9 +176,6 @@ function renderHeaders(table, items, prefix) {
       header.id = `${prefix}-heading-${level.name}-${first}`;
       header.colSpan = next - first;
       const label = textElement("span", level.label(item), level.name === "part" ? "" : "group-label");
-      if (level.name === "part" && item.type) {
-        label.append(" ", textElement("span", item.type, "slot-type"));
-      }
       const detail = level.detail?.(item);
       if (detail) label.append(textElement("span", detail, "secondary"));
       header.append(label);

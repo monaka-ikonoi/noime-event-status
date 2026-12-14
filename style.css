@@ -295,7 +295,7 @@ svg.status {
 
 .matrix-scroll {
   --round-width: 4rem;
-  --slot-width: 5.75rem;
+  --slot-width: 4rem;
   position: relative;
   max-height: max(16rem, min(64vh, 42rem));
   overflow: auto;
@@ -317,7 +317,7 @@ svg.status {
 }
 
 .matrix th, .matrix td {
-  padding: .375rem .3125rem;
+  padding: .375rem .125rem;
   border-inline-end: 1px solid var(--border);
   border-block-end: 1px solid var(--border);
   text-align: center;
@@ -344,6 +344,23 @@ svg.status {
   text-align: start;
 }
 
+/* Let a single-slot date widen its own column when the row has no venue. */
+.matrix:has(.session-heading th[colspan="1"]):not(:has(.session-heading .secondary)) {
+  table-layout: auto;
+
+  & .part-heading th {
+    min-width: var(--slot-width);
+  }
+
+  & .round-column {
+    min-width: var(--round-width);
+  }
+}
+
+.matrix thead tr:not(:has(.secondary)) th {
+  white-space: nowrap;
+}
+
 .matrix .group-label {
   position: sticky;
   inset-inline-start: calc(var(--round-width) + .625rem);
@@ -365,10 +382,6 @@ svg.status {
   text-wrap: balance;
 }
 
-.matrix .slot-type {
-  display: block;
-}
-
 .matrix .secondary {
   display: block;
   margin-top: .125rem;
@@ -384,7 +397,6 @@ svg.status {
   width: var(--round-width);
   padding-inline: .375rem;
   border-inline-end-color: #cbd7e0;
-  text-align: start;
 }
 
 .matrix .member-end:not(:last-child) {
