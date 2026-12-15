@@ -306,14 +306,14 @@ function startCountdown(element, schedule) {
   const phases = [];
   for (const [index, round] of schedule.rounds.entries()) {
     phases.push(
-      [index ? "次回受付開始まで" : "申込受付開始まで", Date.parse(round?.start)],
-      ["申込受付終了まで", Date.parse(round?.end)],
-      ["抽選結果発表まで", Date.parse(round?.result)],
+      [index ? "次回受付開始まで" : "申込受付開始まで", Date.parse(round?.start), "waiting"],
+      ["申込受付終了まで", Date.parse(round?.end), "active"],
+      ["抽選結果発表まで", Date.parse(round?.result), "active"],
     );
   }
   phases.push(
-    ["決済方法選択開始まで", Date.parse(schedule.paymentStart)],
-    ["決済選択締切まで", Date.parse(schedule.paymentEnd)],
+    ["決済方法選択開始まで", Date.parse(schedule.paymentStart), "waiting"],
+    ["決済選択締切まで", Date.parse(schedule.paymentEnd), "payment"],
   );
   if (phases.some(([, end], i) => !Number.isFinite(end) || (i && end < phases[i - 1][1]))) return;
 
@@ -323,19 +323,21 @@ function startCountdown(element, schedule) {
     const now = Date.now();
     const phase = phases.find(([, end]) => end > now);
     if (!phase) {
+      element.dataset.state = "closed";
       element.textContent = "受付終了";
       element.removeAttribute("title");
       document.removeEventListener("visibilitychange", update);
       return;
     }
 
-    const [label, end] = phase;
+    const [label, end, state] = phase;
     const seconds = Math.ceil((end - now) / 1000);
     const days = Math.floor(seconds / 86400);
     const clock = [Math.floor(seconds / 3600) % 24, Math.floor(seconds / 60) % 60, seconds % 60]
       .map((value) => String(value).padStart(2, "0")).join(":");
     element.textContent = label + " " + (days ? days + "日 " : "") + clock;
     if (element.dataset.deadline !== String(end)) {
+      element.dataset.state = state;
       element.dataset.deadline = String(end);
       element.title = new Date(end).toLocaleString("ja-JP", { timeZone: "Asia/Tokyo" }) + " JST";
     }

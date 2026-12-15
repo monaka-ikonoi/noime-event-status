@@ -206,14 +206,25 @@ main {
 
 .countdown {
   padding: .25rem .625rem;
-  border: 1px solid var(--border);
+  border: none;
   border-radius: 999px;
+  background: var(--hover);
   color: var(--muted);
   font-size: .8125rem;
   font-variant-numeric: tabular-nums;
   font-weight: 400;
   max-width: 100%;
   text-wrap: balance;
+}
+
+.countdown[data-state="active"] {
+  background: var(--green);
+  color: var(--surface);
+}
+
+.countdown[data-state="payment"] {
+  background: var(--yellow);
+  color: var(--text);
 }
 
 .legend {
