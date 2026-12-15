@@ -204,7 +204,7 @@ main {
   display: none;
 }
 
-.result-count {
+.countdown {
   padding: .25rem .625rem;
   border: 1px solid var(--border);
   border-radius: 999px;
@@ -212,11 +212,8 @@ main {
   font-size: .8125rem;
   font-variant-numeric: tabular-nums;
   font-weight: 400;
-  white-space: nowrap;
-}
-
-.result-count strong {
-  color: var(--text);
+  max-width: 100%;
+  text-wrap: balance;
 }
 
 .legend {

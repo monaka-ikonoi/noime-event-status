@@ -300,6 +300,53 @@ function showLastUpdated(value) {
   byId("last-updated").replaceChildren(time);
 }
 
+function startCountdown(element, schedule) {
+  if (!Array.isArray(schedule?.rounds) || !schedule.rounds.length) return;
+
+  const phases = [];
+  for (const [index, round] of schedule.rounds.entries()) {
+    phases.push(
+      [index ? "次回受付開始まで" : "申込受付開始まで", Date.parse(round?.start)],
+      ["申込受付終了まで", Date.parse(round?.end)],
+      ["抽選結果発表まで", Date.parse(round?.result)],
+    );
+  }
+  phases.push(
+    ["決済方法選択開始まで", Date.parse(schedule.paymentStart)],
+    ["決済選択締切まで", Date.parse(schedule.paymentEnd)],
+  );
+  if (phases.some(([, end], i) => !Number.isFinite(end) || (i && end < phases[i - 1][1]))) return;
+
+  let timer;
+  function update() {
+    clearTimeout(timer);
+    const now = Date.now();
+    const phase = phases.find(([, end]) => end > now);
+    if (!phase) {
+      element.textContent = "受付終了";
+      element.removeAttribute("title");
+      document.removeEventListener("visibilitychange", update);
+      return;
+    }
+
+    const [label, end] = phase;
+    const seconds = Math.ceil((end - now) / 1000);
+    const days = Math.floor(seconds / 86400);
+    const clock = [Math.floor(seconds / 3600) % 24, Math.floor(seconds / 60) % 60, seconds % 60]
+      .map((value) => String(value).padStart(2, "0")).join(":");
+    element.textContent = label + " " + (days ? days + "日 " : "") + clock;
+    if (element.dataset.deadline !== String(end)) {
+      element.dataset.deadline = String(end);
+      element.title = new Date(end).toLocaleString("ja-JP", { timeZone: "Asia/Tokyo" }) + " JST";
+    }
+    if (!document.hidden) timer = setTimeout(update, (end - now) % 1000 || 1000);
+  }
+
+  element.hidden = false;
+  document.addEventListener("visibilitychange", update);
+  update();
+}
+
 function createEventCard(event, prefix) {
   const card = byId("event-template").content.firstElementChild.cloneNode(true);
   const find = (selector) => card.querySelector(selector);
@@ -307,7 +354,6 @@ function createEventCard(event, prefix) {
   const filters = find(".filters");
   const filterToggle = find(".filter-toggle");
   const matrixScroll = find(".matrix-scroll");
-  const itemCount = find(".item-count");
   const message = find(".event-message");
   const memberNames = [...new Set(event.items.map((item) => item.member))];
   const choiceGroups = [
@@ -321,8 +367,6 @@ function createEventCard(event, prefix) {
   filters.id = `${prefix}-filters`;
   filterToggle.setAttribute("aria-controls", filters.id);
   matrixScroll.setAttribute("aria-label", `${event.name}の販売状況`);
-  itemCount.textContent = event.items.length;
-  find(".round-count").textContent = event.rounds.length;
 
   const notices = [];
   if (event.ignored) notices.push(`欠落や重複、無効な参照があるデータを${event.ignored}件除外しました。`);
@@ -341,7 +385,6 @@ function createEventCard(event, prefix) {
       (members.size === 0 || members.has(item.member)) &&
       (sessions.size === 0 || sessions.has(item.sessionId)),
     );
-    itemCount.textContent = items.length === event.items.length ? items.length : `${items.length} / ${event.items.length}`;
 
     let emptyMessage = "";
     if (event.items.length === 0) {
@@ -407,6 +450,7 @@ async function loadEvents() {
     }
     ids.add(event.id);
     const card = createEventCard(prepareEvent(event), `event-${ids.size}`);
+    startCountdown(card.querySelector(".countdown"), event.schedule);
     card.open = ids.size === 1;
     cards.append(card);
   }
