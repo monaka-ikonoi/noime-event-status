@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T09:06:14Z",
+  "updatedAt": "2026-12-15T18:11:02Z",
   "events": [
     {
       "id": "nem-13th-talk-and-2shot",
@@ -2601,6 +2601,107 @@
             { "itemId": "2027-05-16-2shot-4-吉野心春", "status": "available" },
             { "itemId": "2027-05-30-talk-3-吉野心春", "status": "available" },
             { "itemId": "2027-05-30-2shot-4-吉野心春", "status": "available" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nem-7th-dvd",
+      "name": "7th ANNIVERSARY PREMIUM CONCERT ノイミー盤DVD",
+      "sessions": [
+        { "id": "2027-01-11", "date": "2027-01-11", "venue": "幕張メッセ" }
+      ],
+      "timeslots": [
+        { "id": "part-1", "part": "第1部", "time": "11:00～12:30" },
+        { "id": "part-2", "part": "第2部", "time": "13:00～14:30" },
+        { "id": "part-3", "part": "第3部", "time": "15:30～17:00" },
+        { "id": "part-4", "part": "第4部", "time": "17:30～19:00" }
+      ],
+      "items": [
+        { "id": "2027-01-11-2shot-1-尾木波菜", "sessionId": "2027-01-11", "timeslotId": "part-1", "type": "2S撮影会", "member": "尾木波菜" },
+        { "id": "2027-01-11-sign-2-尾木波菜", "sessionId": "2027-01-11", "timeslotId": "part-2", "type": "サイン会", "member": "尾木波菜" },
+        { "id": "2027-01-11-2shot-3-尾木波菜", "sessionId": "2027-01-11", "timeslotId": "part-3", "type": "2S撮影会", "member": "尾木波菜" },
+        { "id": "2027-01-11-2shot-4-尾木波菜", "sessionId": "2027-01-11", "timeslotId": "part-4", "type": "2S撮影会", "member": "尾木波菜" },
+        { "id": "2027-01-11-sign-3-落合希来里", "sessionId": "2027-01-11", "timeslotId": "part-3", "type": "サイン会", "member": "落合希来里" },
+        { "id": "2027-01-11-2shot-4-落合希来里", "sessionId": "2027-01-11", "timeslotId": "part-4", "type": "2S撮影会", "member": "落合希来里" },
+        { "id": "2027-01-11-2shot-1-蟹沢萌子", "sessionId": "2027-01-11", "timeslotId": "part-1", "type": "2S撮影会", "member": "蟹沢萌子" },
+        { "id": "2027-01-11-2shot-2-蟹沢萌子", "sessionId": "2027-01-11", "timeslotId": "part-2", "type": "2S撮影会", "member": "蟹沢萌子" },
+        { "id": "2027-01-11-2shot-3-蟹沢萌子", "sessionId": "2027-01-11", "timeslotId": "part-3", "type": "2S撮影会", "member": "蟹沢萌子" },
+        { "id": "2027-01-11-sign-4-蟹沢萌子", "sessionId": "2027-01-11", "timeslotId": "part-4", "type": "サイン会", "member": "蟹沢萌子" },
+        { "id": "2027-01-11-sign-3-河口夏音", "sessionId": "2027-01-11", "timeslotId": "part-3", "type": "サイン会", "member": "河口夏音" },
+        { "id": "2027-01-11-2shot-4-河口夏音", "sessionId": "2027-01-11", "timeslotId": "part-4", "type": "2S撮影会", "member": "河口夏音" },
+        { "id": "2027-01-11-2shot-2-川中子奈月心", "sessionId": "2027-01-11", "timeslotId": "part-2", "type": "2S撮影会", "member": "川中子奈月心" },
+        { "id": "2027-01-11-sign-3-川中子奈月心", "sessionId": "2027-01-11", "timeslotId": "part-3", "type": "サイン会", "member": "川中子奈月心" },
+        { "id": "2027-01-11-2shot-4-川中子奈月心", "sessionId": "2027-01-11", "timeslotId": "part-4", "type": "2S撮影会", "member": "川中子奈月心" },
+        { "id": "2027-01-11-2shot-1-櫻井もも", "sessionId": "2027-01-11", "timeslotId": "part-1", "type": "2S撮影会", "member": "櫻井もも" },
+        { "id": "2027-01-11-sign-2-櫻井もも", "sessionId": "2027-01-11", "timeslotId": "part-2", "type": "サイン会", "member": "櫻井もも" },
+        { "id": "2027-01-11-2shot-3-櫻井もも", "sessionId": "2027-01-11", "timeslotId": "part-3", "type": "2S撮影会", "member": "櫻井もも" },
+        { "id": "2027-01-11-2shot-4-櫻井もも", "sessionId": "2027-01-11", "timeslotId": "part-4", "type": "2S撮影会", "member": "櫻井もも" },
+        { "id": "2027-01-11-2shot-1-鈴木瞳美", "sessionId": "2027-01-11", "timeslotId": "part-1", "type": "2S撮影会", "member": "鈴木瞳美" },
+        { "id": "2027-01-11-2shot-2-鈴木瞳美", "sessionId": "2027-01-11", "timeslotId": "part-2", "type": "2S撮影会", "member": "鈴木瞳美" },
+        { "id": "2027-01-11-2shot-3-鈴木瞳美", "sessionId": "2027-01-11", "timeslotId": "part-3", "type": "2S撮影会", "member": "鈴木瞳美" },
+        { "id": "2027-01-11-sign-4-鈴木瞳美", "sessionId": "2027-01-11", "timeslotId": "part-4", "type": "サイン会", "member": "鈴木瞳美" },
+        { "id": "2027-01-11-2shot-1-谷崎早耶", "sessionId": "2027-01-11", "timeslotId": "part-1", "type": "2S撮影会", "member": "谷崎早耶" },
+        { "id": "2027-01-11-2shot-2-谷崎早耶", "sessionId": "2027-01-11", "timeslotId": "part-2", "type": "2S撮影会", "member": "谷崎早耶" },
+        { "id": "2027-01-11-2shot-3-谷崎早耶", "sessionId": "2027-01-11", "timeslotId": "part-3", "type": "2S撮影会", "member": "谷崎早耶" },
+        { "id": "2027-01-11-sign-4-谷崎早耶", "sessionId": "2027-01-11", "timeslotId": "part-4", "type": "サイン会", "member": "谷崎早耶" },
+        { "id": "2027-01-11-2shot-1-冨田菜々風", "sessionId": "2027-01-11", "timeslotId": "part-1", "type": "2S撮影会", "member": "冨田菜々風" },
+        { "id": "2027-01-11-2shot-2-冨田菜々風", "sessionId": "2027-01-11", "timeslotId": "part-2", "type": "2S撮影会", "member": "冨田菜々風" },
+        { "id": "2027-01-11-2shot-3-冨田菜々風", "sessionId": "2027-01-11", "timeslotId": "part-3", "type": "2S撮影会", "member": "冨田菜々風" },
+        { "id": "2027-01-11-sign-4-冨田菜々風", "sessionId": "2027-01-11", "timeslotId": "part-4", "type": "サイン会", "member": "冨田菜々風" },
+        { "id": "2027-01-11-2shot-1-永田詩央里", "sessionId": "2027-01-11", "timeslotId": "part-1", "type": "2S撮影会", "member": "永田詩央里" },
+        { "id": "2027-01-11-2shot-2-永田詩央里", "sessionId": "2027-01-11", "timeslotId": "part-2", "type": "2S撮影会", "member": "永田詩央里" },
+        { "id": "2027-01-11-sign-3-永田詩央里", "sessionId": "2027-01-11", "timeslotId": "part-3", "type": "サイン会", "member": "永田詩央里" },
+        { "id": "2027-01-11-2shot-4-永田詩央里", "sessionId": "2027-01-11", "timeslotId": "part-4", "type": "2S撮影会", "member": "永田詩央里" },
+        { "id": "2027-01-11-2shot-1-本田珠由記", "sessionId": "2027-01-11", "timeslotId": "part-1", "type": "2S撮影会", "member": "本田珠由記" },
+        { "id": "2027-01-11-sign-2-本田珠由記", "sessionId": "2027-01-11", "timeslotId": "part-2", "type": "サイン会", "member": "本田珠由記" },
+        { "id": "2027-01-11-2shot-3-本田珠由記", "sessionId": "2027-01-11", "timeslotId": "part-3", "type": "2S撮影会", "member": "本田珠由記" },
+        { "id": "2027-01-11-2shot-4-本田珠由記", "sessionId": "2027-01-11", "timeslotId": "part-4", "type": "2S撮影会", "member": "本田珠由記" }
+      ],
+      "rounds": [
+        {
+          "id": "sale-6-round-1",
+          "name": "6-1",
+          "items": [
+            { "itemId": "2027-01-11-2shot-1-尾木波菜", "status": "available" },
+            { "itemId": "2027-01-11-sign-2-尾木波菜", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-3-尾木波菜", "status": "available" },
+            { "itemId": "2027-01-11-2shot-4-尾木波菜", "status": "sold-out" },
+            { "itemId": "2027-01-11-sign-3-落合希来里", "status": "available" },
+            { "itemId": "2027-01-11-2shot-4-落合希来里", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-1-蟹沢萌子", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-2-蟹沢萌子", "status": "available" },
+            { "itemId": "2027-01-11-2shot-3-蟹沢萌子", "status": "available" },
+            { "itemId": "2027-01-11-sign-4-蟹沢萌子", "status": "sold-out" },
+            { "itemId": "2027-01-11-sign-3-河口夏音", "status": "available" },
+            { "itemId": "2027-01-11-2shot-4-河口夏音", "status": "available" },
+            { "itemId": "2027-01-11-2shot-2-川中子奈月心", "status": "available" },
+            { "itemId": "2027-01-11-sign-3-川中子奈月心", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-4-川中子奈月心", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-1-櫻井もも", "status": "available" },
+            { "itemId": "2027-01-11-sign-2-櫻井もも", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-3-櫻井もも", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-4-櫻井もも", "status": "available" },
+            { "itemId": "2027-01-11-2shot-1-鈴木瞳美", "status": "available" },
+            { "itemId": "2027-01-11-2shot-2-鈴木瞳美", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-3-鈴木瞳美", "status": "available" },
+            { "itemId": "2027-01-11-sign-4-鈴木瞳美", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-1-谷崎早耶", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-2-谷崎早耶", "status": "available" },
+            { "itemId": "2027-01-11-2shot-3-谷崎早耶", "status": "available" },
+            { "itemId": "2027-01-11-sign-4-谷崎早耶", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-1-冨田菜々風", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-2-冨田菜々風", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-3-冨田菜々風", "status": "available" },
+            { "itemId": "2027-01-11-sign-4-冨田菜々風", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-1-永田詩央里", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-2-永田詩央里", "status": "sold-out" },
+            { "itemId": "2027-01-11-sign-3-永田詩央里", "status": "available" },
+            { "itemId": "2027-01-11-2shot-4-永田詩央里", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-1-本田珠由記", "status": "available" },
+            { "itemId": "2027-01-11-sign-2-本田珠由記", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-3-本田珠由記", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-4-本田珠由記", "status": "sold-out" }
           ]
         }
       ]
