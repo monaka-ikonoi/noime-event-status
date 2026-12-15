@@ -424,6 +424,14 @@ svg.status {
   font-weight: 600;
 }
 
+.matrix .part-heading th.highlighted, .matrix tbody td.highlighted {
+  background: var(--tint);
+}
+
+.matrix tbody tr:hover td.highlighted {
+  background: color-mix(in srgb, var(--green) 36%, var(--surface));
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;

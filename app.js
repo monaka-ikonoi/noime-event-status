@@ -226,6 +226,30 @@ function renderMatrix(event, items, prefix) {
     }
   }
 
+  const parts = table.tHead.querySelector(".part-heading");
+  let highlighted = -1;
+
+  function highlightColumn(column) {
+    if (column === highlighted) return;
+    for (const index of [highlighted, column]) {
+      if (index < 0) continue;
+      const active = index === column;
+      parts.cells[index].classList.toggle("highlighted", active);
+      for (const row of body.rows) {
+        // The first body cell holds the round label.
+        row.cells[index + 1].classList.toggle("highlighted", active);
+      }
+    }
+    highlighted = column;
+  }
+
+  table.addEventListener("mouseover", (event) => {
+    const cell = event.target.closest("td, th");
+    if (cell?.parentElement === parts) highlightColumn(cell.cellIndex);
+    else highlightColumn(cell?.tagName === "TD" ? cell.cellIndex - 1 : -1);
+  });
+  table.addEventListener("mouseleave", () => highlightColumn(-1));
+
   return table;
 }
 
