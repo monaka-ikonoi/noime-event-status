@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:07:15Z",
+  "updatedAt": "2026-12-17T09:01:06Z",
   "events": [
     {
       "id": "nem-13th-talk-and-2shot",
@@ -3501,6 +3501,51 @@
         {
           "id": "sale-6-round-2",
           "name": "6-2",
+          "items": [
+            { "itemId": "2027-01-11-2shot-1-尾木波菜", "status": "sold-out" },
+            { "itemId": "2027-01-11-sign-2-尾木波菜", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-3-尾木波菜", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-4-尾木波菜", "status": "sold-out" },
+            { "itemId": "2027-01-11-sign-3-落合希来里", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-4-落合希来里", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-1-蟹沢萌子", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-2-蟹沢萌子", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-3-蟹沢萌子", "status": "sold-out" },
+            { "itemId": "2027-01-11-sign-4-蟹沢萌子", "status": "sold-out" },
+            { "itemId": "2027-01-11-sign-3-河口夏音", "status": "available" },
+            { "itemId": "2027-01-11-2shot-4-河口夏音", "status": "available" },
+            { "itemId": "2027-01-11-2shot-2-川中子奈月心", "status": "sold-out" },
+            { "itemId": "2027-01-11-sign-3-川中子奈月心", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-4-川中子奈月心", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-1-櫻井もも", "status": "sold-out" },
+            { "itemId": "2027-01-11-sign-2-櫻井もも", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-3-櫻井もも", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-4-櫻井もも", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-1-鈴木瞳美", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-2-鈴木瞳美", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-3-鈴木瞳美", "status": "sold-out" },
+            { "itemId": "2027-01-11-sign-4-鈴木瞳美", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-1-谷崎早耶", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-2-谷崎早耶", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-3-谷崎早耶", "status": "sold-out" },
+            { "itemId": "2027-01-11-sign-4-谷崎早耶", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-1-冨田菜々風", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-2-冨田菜々風", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-3-冨田菜々風", "status": "sold-out" },
+            { "itemId": "2027-01-11-sign-4-冨田菜々風", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-1-永田詩央里", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-2-永田詩央里", "status": "sold-out" },
+            { "itemId": "2027-01-11-sign-3-永田詩央里", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-4-永田詩央里", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-1-本田珠由記", "status": "sold-out" },
+            { "itemId": "2027-01-11-sign-2-本田珠由記", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-3-本田珠由記", "status": "sold-out" },
+            { "itemId": "2027-01-11-2shot-4-本田珠由記", "status": "sold-out" }
+          ]
+        },
+        {
+          "id": "sale-6-round-3",
+          "name": "6-3",
           "items": [
             { "itemId": "2027-01-11-2shot-1-尾木波菜", "status": "sold-out" },
             { "itemId": "2027-01-11-sign-2-尾木波菜", "status": "sold-out" },
